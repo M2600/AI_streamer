@@ -1,6 +1,6 @@
 llm:
   # ollama pull <model> 済みのモデル名
-  model: llama3
+  model: qwen3.5:9b
   host: http://localhost:11434
 
 tts:
